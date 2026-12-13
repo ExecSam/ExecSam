@@ -69,6 +69,7 @@ Most of what's on this page started as an annoyance. My webcam couldn't do Windo
 </picture>
 
 <!--activity:start-->
+- `10 Dec` &nbsp;pushed to [NoHello](https://github.com/ExecSam/NoHello)
 - `10 Dec` &nbsp;shipped **[NoHello 0.2.0](https://github.com/ExecSam/NoHello/releases/tag/v0.2.0)** of [NoHello](https://github.com/ExecSam/NoHello)
 - `27 Nov` &nbsp;pushed to [PickaSticka](https://github.com/ExecSam/PickaSticka)
 <!--activity:end-->
